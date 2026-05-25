@@ -1,0 +1,14 @@
+Library/
+Logs/
+Temp/
+Obj/
+Build/
+Builds/
+UserSettings/
+_temp_assets/
+*.apk
+*.aab
+*.unitypackage
+.vs/
+.vscode/
+.idea/
